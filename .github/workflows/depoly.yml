@@ -4,7 +4,7 @@ name: Python CI CD Deployment
 on:
   push:
     branches:
-      - main
+      - master
 
 jobs:
   testing:
